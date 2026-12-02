@@ -41,14 +41,14 @@ Generaliste,SOR TV,1,FOUND_UNTESTED
 Generaliste,NTS,1,FOUND_UNTESTED
 Generaliste,BNT4,1,FOUND_UNTESTED
 Generaliste,Media TV,1,FOUND_UNTESTED
-Filme,viju TV1000,5,FOUND_UNTESTED
+Filme,viju TV1000,3,FOUND_UNTESTED
 Filme,viju TV1000 Action,0,NOT_FOUND
 Filme,viju TV1000 Russkoe,0,NOT_FOUND
 Filme,FilmUA Drama,0,NOT_FOUND
 Filme,viju+ Serial,1,FOUND_UNTESTED
 Filme,BOLT,1,FOUND_UNTESTED
 Filme,Kino TV,2,FOUND_UNTESTED
-Filme,Comedy Central,19,FOUND_UNTESTED
+Filme,Comedy Central,18,FOUND_UNTESTED
 Filme,Indiya TV,0,NOT_FOUND
 Filme,Cinemaraton Moldova,0,NOT_FOUND
 Filme,Kinokomediya,0,NOT_FOUND
@@ -74,8 +74,8 @@ Filme,Cinema,2,FOUND_UNTESTED
 Filme,Black,2,FOUND_UNTESTED
 Filme,Red,3,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
-Documentare,Discovery Channel,16,FOUND_UNTESTED
-Documentare,Animal Planet,8,FOUND_UNTESTED
+Documentare,Discovery Channel,14,FOUND_UNTESTED
+Documentare,Animal Planet,7,FOUND_UNTESTED
 Documentare,Investigation Discovery,6,FOUND_UNTESTED
 Documentare,viju Explore,1,FOUND_UNTESTED
 Documentare,viju History,1,FOUND_UNTESTED
@@ -90,7 +90,7 @@ Sport,Eurosport 2,13,FOUND_UNTESTED
 Sport,Setanta Sports,6,FOUND_UNTESTED
 Sport,Setanta Sports 1,0,NOT_FOUND
 Sport,Setanta Sports 2,0,NOT_FOUND
-Sport,viju+ Sport,2,FOUND_UNTESTED
+Sport,viju+ Sport,1,FOUND_UNTESTED
 Sport,Match Planeta,1,FOUND_UNTESTED
 Sport,MMA-TV,2,FOUND_UNTESTED
 Sport,Realitatea Sportiva,1,FOUND_UNTESTED
@@ -98,7 +98,7 @@ Sport,WE SPORT TV,0,NOT_FOUND
 Muzica,MTV 80s,0,NOT_FOUND
 Muzica,MTV 90s,0,NOT_FOUND
 Muzica,MTV Live,1,FOUND_UNTESTED
-Muzica,Europa Plus TV,2,FOUND_UNTESTED
+Muzica,Europa Plus TV,1,FOUND_UNTESTED
 Muzica,TNT Music,0,NOT_FOUND
 Muzica,Shanson TV,1,FOUND_UNTESTED
 Muzica,Noroc TV,1,FOUND_UNTESTED
@@ -111,6 +111,6 @@ Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,1,FOUND_UNTESTED
 Copii,Cartoon Network,24,FOUND_UNTESTED
-Copii,Nickelodeon,34,FOUND_UNTESTED
+Copii,Nickelodeon,32,FOUND_UNTESTED
 Copii,Mult,3,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
