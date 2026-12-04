@@ -26,7 +26,7 @@ Generaliste,Peretz International,1,FOUND_UNTESTED
 Generaliste,4 TV International,0,NOT_FOUND
 Generaliste,TVC 21,0,NOT_FOUND
 Generaliste,N4,0,NOT_FOUND
-Generaliste,Agro TV Moldova,0,NOT_FOUND
+Generaliste,Agro TV Moldova,1,FOUND_UNTESTED
 Generaliste,Cinema 1,0,NOT_FOUND
 Generaliste,7TV Moldova,0,NOT_FOUND
 Generaliste,Global 24,0,NOT_FOUND
@@ -65,7 +65,7 @@ Filme,viju+ Premiere,1,FOUND_UNTESTED
 Filme,Kinoseriya,1,FOUND_UNTESTED
 Filme,Kinosemya,0,NOT_FOUND
 Filme,Muzhskoe Kino,1,FOUND_UNTESTED
-Filme,Kinoman,0,NOT_FOUND
+Filme,Kinoman,1,FOUND_UNTESTED
 Filme,Star Cinema,1,FOUND_UNTESTED
 Filme,Star Family,1,FOUND_UNTESTED
 Filme,Kinosvidanie,1,FOUND_UNTESTED
@@ -102,15 +102,15 @@ Muzica,Europa Plus TV,1,FOUND_UNTESTED
 Muzica,TNT Music,0,NOT_FOUND
 Muzica,Shanson TV,1,FOUND_UNTESTED
 Muzica,Noroc TV,1,FOUND_UNTESTED
-Muzica,Busuioc TV,0,NOT_FOUND
+Muzica,Busuioc TV,1,FOUND_UNTESTED
 Muzica,Taraf TV,1,FOUND_UNTESTED
 Muzica,Etno TV,1,FOUND_UNTESTED
 Muzica,Favorit TV,1,FOUND_UNTESTED
 Muzica,UTV,5,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
-Muzica,Disco Mix,1,FOUND_UNTESTED
-Copii,Cartoon Network,24,FOUND_UNTESTED
+Muzica,Disco Mix,0,NOT_FOUND
+Copii,Cartoon Network,23,FOUND_UNTESTED
 Copii,Nickelodeon,32,FOUND_UNTESTED
-Copii,Mult,3,FOUND_UNTESTED
+Copii,Mult,2,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
