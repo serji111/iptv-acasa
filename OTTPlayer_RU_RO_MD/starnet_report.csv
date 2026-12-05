@@ -31,7 +31,7 @@ Generaliste,Cinema 1,0,NOT_FOUND
 Generaliste,7TV Moldova,0,NOT_FOUND
 Generaliste,Global 24,0,NOT_FOUND
 Generaliste,Privesc.Eu,1,FOUND_UNTESTED
-Generaliste,Drochia TV,0,NOT_FOUND
+Generaliste,Drochia TV,1,FOUND_UNTESTED
 Generaliste,Canal Regional,0,NOT_FOUND
 Generaliste,Elita TV,0,NOT_FOUND
 Generaliste,Axial TV,0,NOT_FOUND
@@ -48,7 +48,7 @@ Filme,FilmUA Drama,0,NOT_FOUND
 Filme,viju+ Serial,1,FOUND_UNTESTED
 Filme,BOLT,1,FOUND_UNTESTED
 Filme,Kino TV,2,FOUND_UNTESTED
-Filme,Comedy Central,18,FOUND_UNTESTED
+Filme,Comedy Central,19,FOUND_UNTESTED
 Filme,Indiya TV,0,NOT_FOUND
 Filme,Cinemaraton Moldova,0,NOT_FOUND
 Filme,Kinokomediya,0,NOT_FOUND
