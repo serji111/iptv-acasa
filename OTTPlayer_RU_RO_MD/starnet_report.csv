@@ -2,7 +2,7 @@ category,channel,candidate_streams,status
 Generaliste,Moldova 1,1,FOUND_UNTESTED
 Generaliste,Moldova 2,1,FOUND_UNTESTED
 Generaliste,Jurnal TV,0,NOT_FOUND
-Generaliste,TV8,5,FOUND_UNTESTED
+Generaliste,TV8,4,FOUND_UNTESTED
 Generaliste,PRO TV Chișinău,1,FOUND_UNTESTED
 Generaliste,TVR Moldova,2,FOUND_UNTESTED
 Generaliste,One TV,3,FOUND_UNTESTED
@@ -15,14 +15,14 @@ Generaliste,Prima TV Moldova,0,NOT_FOUND
 Generaliste,Realitatea TV,1,FOUND_UNTESTED
 Generaliste,TV9,2,FOUND_UNTESTED
 Generaliste,Kanal D,3,FOUND_UNTESTED
-Generaliste,TNT International,2,FOUND_UNTESTED
+Generaliste,TNT International,1,FOUND_UNTESTED
 Generaliste,STS International,0,NOT_FOUND
 Generaliste,Pyatnitsa International,1,FOUND_UNTESTED
 Generaliste,5 International,0,NOT_FOUND
 Generaliste,Domashniy International,0,NOT_FOUND
 Generaliste,TV3 International,0,NOT_FOUND
 Generaliste,TNT4 International,1,FOUND_UNTESTED
-Generaliste,Peretz International,1,FOUND_UNTESTED
+Generaliste,Peretz International,0,NOT_FOUND
 Generaliste,4 TV International,0,NOT_FOUND
 Generaliste,TVC 21,0,NOT_FOUND
 Generaliste,N4,0,NOT_FOUND
@@ -45,8 +45,8 @@ Filme,viju TV1000,3,FOUND_UNTESTED
 Filme,viju TV1000 Action,0,NOT_FOUND
 Filme,viju TV1000 Russkoe,0,NOT_FOUND
 Filme,FilmUA Drama,0,NOT_FOUND
-Filme,viju+ Serial,1,FOUND_UNTESTED
-Filme,BOLT,1,FOUND_UNTESTED
+Filme,viju+ Serial,0,NOT_FOUND
+Filme,BOLT,0,NOT_FOUND
 Filme,Kino TV,2,FOUND_UNTESTED
 Filme,Comedy Central,19,FOUND_UNTESTED
 Filme,Indiya TV,0,NOT_FOUND
@@ -55,13 +55,13 @@ Filme,Kinokomediya,0,NOT_FOUND
 Filme,Kinopremyera,1,FOUND_UNTESTED
 Filme,Rodnoe Kino,1,FOUND_UNTESTED
 Filme,Kinohit,1,FOUND_UNTESTED
-Filme,Kinomix,2,FOUND_UNTESTED
+Filme,Kinomix,1,FOUND_UNTESTED
 Filme,ACASA,1,FOUND_UNTESTED
 Filme,Acasa Gold,1,FOUND_UNTESTED
 Filme,Mosfilm,1,FOUND_UNTESTED
-Filme,viju+ Comedy,1,FOUND_UNTESTED
-Filme,viju+ Megahit,1,FOUND_UNTESTED
-Filme,viju+ Premiere,1,FOUND_UNTESTED
+Filme,viju+ Comedy,0,NOT_FOUND
+Filme,viju+ Megahit,0,NOT_FOUND
+Filme,viju+ Premiere,0,NOT_FOUND
 Filme,Kinoseriya,1,FOUND_UNTESTED
 Filme,Kinosemya,0,NOT_FOUND
 Filme,Muzhskoe Kino,1,FOUND_UNTESTED
@@ -71,23 +71,23 @@ Filme,Star Family,1,FOUND_UNTESTED
 Filme,Kinosvidanie,1,FOUND_UNTESTED
 Filme,Nashe Novoe Kino,1,FOUND_UNTESTED
 Filme,Cinema,2,FOUND_UNTESTED
-Filme,Black,2,FOUND_UNTESTED
+Filme,Black,0,NOT_FOUND
 Filme,Red,3,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
-Documentare,Discovery Channel,15,FOUND_UNTESTED
-Documentare,Animal Planet,7,FOUND_UNTESTED
-Documentare,Investigation Discovery,8,FOUND_UNTESTED
+Documentare,Discovery Channel,14,FOUND_UNTESTED
+Documentare,Animal Planet,6,FOUND_UNTESTED
+Documentare,Investigation Discovery,7,FOUND_UNTESTED
 Documentare,viju Explore,1,FOUND_UNTESTED
 Documentare,viju History,1,FOUND_UNTESTED
 Documentare,viju Nature,1,FOUND_UNTESTED
-Documentare,viju+ Planet,1,FOUND_UNTESTED
+Documentare,viju+ Planet,0,NOT_FOUND
 Documentare,Da Vinci,2,FOUND_UNTESTED
 Documentare,HDL,0,NOT_FOUND
 Documentare,Perviy Kosmicheskiy,0,NOT_FOUND
 Documentare,V mire zhivotnyh,0,NOT_FOUND
 Sport,Eurosport 1,14,FOUND_UNTESTED
 Sport,Eurosport 2,13,FOUND_UNTESTED
-Sport,Setanta Sports,6,FOUND_UNTESTED
+Sport,Setanta Sports,2,FOUND_UNTESTED
 Sport,Setanta Sports 1,0,NOT_FOUND
 Sport,Setanta Sports 2,0,NOT_FOUND
 Sport,viju+ Sport,1,FOUND_UNTESTED
@@ -111,6 +111,6 @@ Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,0,NOT_FOUND
 Copii,Cartoon Network,24,FOUND_UNTESTED
-Copii,Nickelodeon,34,FOUND_UNTESTED
+Copii,Nickelodeon,33,FOUND_UNTESTED
 Copii,Mult,2,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
