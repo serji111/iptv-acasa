@@ -72,7 +72,7 @@ Filme,Kinosvidanie,1,FOUND_UNTESTED
 Filme,Nashe Novoe Kino,1,FOUND_UNTESTED
 Filme,Cinema,2,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
-Filme,Red,3,FOUND_UNTESTED
+Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
 Documentare,Discovery Channel,14,FOUND_UNTESTED
 Documentare,Animal Planet,6,FOUND_UNTESTED
@@ -106,7 +106,7 @@ Muzica,Busuioc TV,1,FOUND_UNTESTED
 Muzica,Taraf TV,1,FOUND_UNTESTED
 Muzica,Etno TV,1,FOUND_UNTESTED
 Muzica,Favorit TV,1,FOUND_UNTESTED
-Muzica,UTV,5,FOUND_UNTESTED
+Muzica,UTV,6,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,0,NOT_FOUND
