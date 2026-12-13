@@ -5,7 +5,7 @@ Generaliste,Jurnal TV,0,NOT_FOUND
 Generaliste,TV8,4,FOUND_UNTESTED
 Generaliste,PRO TV Chișinău,1,FOUND_UNTESTED
 Generaliste,TVR Moldova,2,FOUND_UNTESTED
-Generaliste,One TV,3,FOUND_UNTESTED
+Generaliste,One TV,4,FOUND_UNTESTED
 Generaliste,Star TV,2,FOUND_UNTESTED
 Generaliste,Premiera TV,0,NOT_FOUND
 Generaliste,Next TV,1,FOUND_UNTESTED
@@ -75,7 +75,7 @@ Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
 Documentare,Discovery Channel,12,FOUND_UNTESTED
-Documentare,Animal Planet,6,FOUND_UNTESTED
+Documentare,Animal Planet,5,FOUND_UNTESTED
 Documentare,Investigation Discovery,7,FOUND_UNTESTED
 Documentare,viju Explore,1,FOUND_UNTESTED
 Documentare,viju History,1,FOUND_UNTESTED
@@ -110,7 +110,7 @@ Muzica,UTV,7,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,0,NOT_FOUND
-Copii,Cartoon Network,23,FOUND_UNTESTED
-Copii,Nickelodeon,33,FOUND_UNTESTED
+Copii,Cartoon Network,22,FOUND_UNTESTED
+Copii,Nickelodeon,31,FOUND_UNTESTED
 Copii,Mult,2,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
