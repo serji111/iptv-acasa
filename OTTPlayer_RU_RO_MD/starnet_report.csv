@@ -27,7 +27,7 @@ Generaliste,4 TV International,0,NOT_FOUND
 Generaliste,TVC 21,0,NOT_FOUND
 Generaliste,N4,0,NOT_FOUND
 Generaliste,Agro TV Moldova,1,FOUND_UNTESTED
-Generaliste,Cinema 1,0,NOT_FOUND
+Generaliste,Cinema 1,1,FOUND_UNTESTED
 Generaliste,7TV Moldova,0,NOT_FOUND
 Generaliste,Global 24,0,NOT_FOUND
 Generaliste,Privesc.Eu,1,FOUND_UNTESTED
@@ -70,13 +70,13 @@ Filme,Star Cinema,1,FOUND_UNTESTED
 Filme,Star Family,1,FOUND_UNTESTED
 Filme,Kinosvidanie,1,FOUND_UNTESTED
 Filme,Nashe Novoe Kino,1,FOUND_UNTESTED
-Filme,Cinema,2,FOUND_UNTESTED
+Filme,Cinema,3,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
-Documentare,Discovery Channel,12,FOUND_UNTESTED
-Documentare,Animal Planet,5,FOUND_UNTESTED
-Documentare,Investigation Discovery,7,FOUND_UNTESTED
+Documentare,Discovery Channel,13,FOUND_UNTESTED
+Documentare,Animal Planet,7,FOUND_UNTESTED
+Documentare,Investigation Discovery,9,FOUND_UNTESTED
 Documentare,viju Explore,1,FOUND_UNTESTED
 Documentare,viju History,1,FOUND_UNTESTED
 Documentare,viju Nature,1,FOUND_UNTESTED
