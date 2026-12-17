@@ -48,7 +48,7 @@ Filme,FilmUA Drama,0,NOT_FOUND
 Filme,viju+ Serial,0,NOT_FOUND
 Filme,BOLT,0,NOT_FOUND
 Filme,Kino TV,2,FOUND_UNTESTED
-Filme,Comedy Central,18,FOUND_UNTESTED
+Filme,Comedy Central,19,FOUND_UNTESTED
 Filme,Indiya TV,0,NOT_FOUND
 Filme,Cinemaraton Moldova,0,NOT_FOUND
 Filme,Kinokomediya,0,NOT_FOUND
@@ -74,8 +74,8 @@ Filme,Cinema,3,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
-Documentare,Discovery Channel,13,FOUND_UNTESTED
-Documentare,Animal Planet,7,FOUND_UNTESTED
+Documentare,Discovery Channel,14,FOUND_UNTESTED
+Documentare,Animal Planet,8,FOUND_UNTESTED
 Documentare,Investigation Discovery,9,FOUND_UNTESTED
 Documentare,viju Explore,1,FOUND_UNTESTED
 Documentare,viju History,1,FOUND_UNTESTED
@@ -110,7 +110,7 @@ Muzica,UTV,7,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,0,NOT_FOUND
-Copii,Cartoon Network,23,FOUND_UNTESTED
+Copii,Cartoon Network,24,FOUND_UNTESTED
 Copii,Nickelodeon,31,FOUND_UNTESTED
 Copii,Mult,2,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
