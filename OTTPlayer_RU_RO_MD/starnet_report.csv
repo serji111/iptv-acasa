@@ -74,9 +74,9 @@ Filme,Cinema,3,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,3,FOUND_UNTESTED
-Documentare,Discovery Channel,14,FOUND_UNTESTED
+Documentare,Discovery Channel,13,FOUND_UNTESTED
 Documentare,Animal Planet,8,FOUND_UNTESTED
-Documentare,Investigation Discovery,9,FOUND_UNTESTED
+Documentare,Investigation Discovery,8,FOUND_UNTESTED
 Documentare,viju Explore,1,FOUND_UNTESTED
 Documentare,viju History,1,FOUND_UNTESTED
 Documentare,viju Nature,1,FOUND_UNTESTED
@@ -85,8 +85,8 @@ Documentare,Da Vinci,2,FOUND_UNTESTED
 Documentare,HDL,0,NOT_FOUND
 Documentare,Perviy Kosmicheskiy,0,NOT_FOUND
 Documentare,V mire zhivotnyh,0,NOT_FOUND
-Sport,Eurosport 1,14,FOUND_UNTESTED
-Sport,Eurosport 2,13,FOUND_UNTESTED
+Sport,Eurosport 1,13,FOUND_UNTESTED
+Sport,Eurosport 2,12,FOUND_UNTESTED
 Sport,Setanta Sports,2,FOUND_UNTESTED
 Sport,Setanta Sports 1,0,NOT_FOUND
 Sport,Setanta Sports 2,0,NOT_FOUND
@@ -110,7 +110,7 @@ Muzica,UTV,7,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,0,NOT_FOUND
-Copii,Cartoon Network,24,FOUND_UNTESTED
-Copii,Nickelodeon,31,FOUND_UNTESTED
+Copii,Cartoon Network,22,FOUND_UNTESTED
+Copii,Nickelodeon,30,FOUND_UNTESTED
 Copii,Mult,2,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
