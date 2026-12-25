@@ -78,10 +78,10 @@ Documentare,Discovery Channel,15,FOUND_UNTESTED
 Documentare,Animal Planet,7,FOUND_UNTESTED
 Documentare,Investigation Discovery,7,FOUND_UNTESTED
 Documentare,viju Explore,0,NOT_FOUND
-Documentare,viju History,1,FOUND_UNTESTED
+Documentare,viju History,0,NOT_FOUND
 Documentare,viju Nature,0,NOT_FOUND
 Documentare,viju+ Planet,0,NOT_FOUND
-Documentare,Da Vinci,1,FOUND_UNTESTED
+Documentare,Da Vinci,2,FOUND_UNTESTED
 Documentare,HDL,0,NOT_FOUND
 Documentare,Perviy Kosmicheskiy,0,NOT_FOUND
 Documentare,V mire zhivotnyh,0,NOT_FOUND
@@ -90,7 +90,7 @@ Sport,Eurosport 2,12,FOUND_UNTESTED
 Sport,Setanta Sports,2,FOUND_UNTESTED
 Sport,Setanta Sports 1,0,NOT_FOUND
 Sport,Setanta Sports 2,0,NOT_FOUND
-Sport,viju+ Sport,1,FOUND_UNTESTED
+Sport,viju+ Sport,0,NOT_FOUND
 Sport,Match Planeta,0,NOT_FOUND
 Sport,MMA-TV,2,FOUND_UNTESTED
 Sport,Realitatea Sportiva,1,FOUND_UNTESTED
@@ -106,11 +106,11 @@ Muzica,Busuioc TV,1,FOUND_UNTESTED
 Muzica,Taraf TV,1,FOUND_UNTESTED
 Muzica,Etno TV,1,FOUND_UNTESTED
 Muzica,Favorit TV,1,FOUND_UNTESTED
-Muzica,UTV,7,FOUND_UNTESTED
+Muzica,UTV,6,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
 Muzica,Disco Mix,0,NOT_FOUND
-Copii,Cartoon Network,20,FOUND_UNTESTED
-Copii,Nickelodeon,33,FOUND_UNTESTED
+Copii,Cartoon Network,24,FOUND_UNTESTED
+Copii,Nickelodeon,34,FOUND_UNTESTED
 Copii,Mult,1,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
