@@ -15,7 +15,7 @@ Generaliste,Prima TV Moldova,0,NOT_FOUND
 Generaliste,Realitatea TV,1,FOUND_UNTESTED
 Generaliste,TV9,2,FOUND_UNTESTED
 Generaliste,Kanal D,3,FOUND_UNTESTED
-Generaliste,TNT International,1,FOUND_UNTESTED
+Generaliste,TNT International,0,NOT_FOUND
 Generaliste,STS International,0,NOT_FOUND
 Generaliste,Pyatnitsa International,0,NOT_FOUND
 Generaliste,5 International,0,NOT_FOUND
@@ -48,7 +48,7 @@ Filme,FilmUA Drama,0,NOT_FOUND
 Filme,viju+ Serial,0,NOT_FOUND
 Filme,BOLT,0,NOT_FOUND
 Filme,Kino TV,2,FOUND_UNTESTED
-Filme,Comedy Central,19,FOUND_UNTESTED
+Filme,Comedy Central,20,FOUND_UNTESTED
 Filme,Indiya TV,0,NOT_FOUND
 Filme,Cinemaraton Moldova,0,NOT_FOUND
 Filme,Kinokomediya,0,NOT_FOUND
@@ -74,7 +74,7 @@ Filme,Cinema,4,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,2,FOUND_UNTESTED
-Documentare,Discovery Channel,15,FOUND_UNTESTED
+Documentare,Discovery Channel,16,FOUND_UNTESTED
 Documentare,Animal Planet,7,FOUND_UNTESTED
 Documentare,Investigation Discovery,7,FOUND_UNTESTED
 Documentare,viju Explore,0,NOT_FOUND
@@ -85,8 +85,8 @@ Documentare,Da Vinci,2,FOUND_UNTESTED
 Documentare,HDL,0,NOT_FOUND
 Documentare,Perviy Kosmicheskiy,0,NOT_FOUND
 Documentare,V mire zhivotnyh,0,NOT_FOUND
-Sport,Eurosport 1,13,FOUND_UNTESTED
-Sport,Eurosport 2,12,FOUND_UNTESTED
+Sport,Eurosport 1,12,FOUND_UNTESTED
+Sport,Eurosport 2,11,FOUND_UNTESTED
 Sport,Setanta Sports,2,FOUND_UNTESTED
 Sport,Setanta Sports 1,0,NOT_FOUND
 Sport,Setanta Sports 2,0,NOT_FOUND
