@@ -5,7 +5,7 @@ Generaliste,Jurnal TV,0,NOT_FOUND
 Generaliste,TV8,4,FOUND_UNTESTED
 Generaliste,PRO TV Chișinău,1,FOUND_UNTESTED
 Generaliste,TVR Moldova,2,FOUND_UNTESTED
-Generaliste,One TV,4,FOUND_UNTESTED
+Generaliste,One TV,3,FOUND_UNTESTED
 Generaliste,Star TV,2,FOUND_UNTESTED
 Generaliste,Premiera TV,0,NOT_FOUND
 Generaliste,Next TV,1,FOUND_UNTESTED
@@ -27,7 +27,7 @@ Generaliste,4 TV International,0,NOT_FOUND
 Generaliste,TVC 21,0,NOT_FOUND
 Generaliste,N4,0,NOT_FOUND
 Generaliste,Agro TV Moldova,1,FOUND_UNTESTED
-Generaliste,Cinema 1,1,FOUND_UNTESTED
+Generaliste,Cinema 1,0,NOT_FOUND
 Generaliste,7TV Moldova,0,NOT_FOUND
 Generaliste,Global 24,0,NOT_FOUND
 Generaliste,Privesc.Eu,1,FOUND_UNTESTED
@@ -41,14 +41,14 @@ Generaliste,SOR TV,1,FOUND_UNTESTED
 Generaliste,NTS,1,FOUND_UNTESTED
 Generaliste,BNT4,1,FOUND_UNTESTED
 Generaliste,Media TV,1,FOUND_UNTESTED
-Filme,viju TV1000,3,FOUND_UNTESTED
+Filme,viju TV1000,2,FOUND_UNTESTED
 Filme,viju TV1000 Action,0,NOT_FOUND
 Filme,viju TV1000 Russkoe,0,NOT_FOUND
 Filme,FilmUA Drama,0,NOT_FOUND
 Filme,viju+ Serial,0,NOT_FOUND
 Filme,BOLT,0,NOT_FOUND
 Filme,Kino TV,2,FOUND_UNTESTED
-Filme,Comedy Central,20,FOUND_UNTESTED
+Filme,Comedy Central,19,FOUND_UNTESTED
 Filme,Indiya TV,0,NOT_FOUND
 Filme,Cinemaraton Moldova,0,NOT_FOUND
 Filme,Kinokomediya,0,NOT_FOUND
@@ -70,23 +70,23 @@ Filme,Star Cinema,1,FOUND_UNTESTED
 Filme,Star Family,1,FOUND_UNTESTED
 Filme,Kinosvidanie,0,NOT_FOUND
 Filme,Nashe Novoe Kino,1,FOUND_UNTESTED
-Filme,Cinema,4,FOUND_UNTESTED
+Filme,Cinema,2,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,2,FOUND_UNTESTED
-Documentare,Discovery Channel,16,FOUND_UNTESTED
-Documentare,Animal Planet,7,FOUND_UNTESTED
+Documentare,Discovery Channel,14,FOUND_UNTESTED
+Documentare,Animal Planet,8,FOUND_UNTESTED
 Documentare,Investigation Discovery,7,FOUND_UNTESTED
 Documentare,viju Explore,0,NOT_FOUND
 Documentare,viju History,0,NOT_FOUND
 Documentare,viju Nature,0,NOT_FOUND
 Documentare,viju+ Planet,0,NOT_FOUND
-Documentare,Da Vinci,2,FOUND_UNTESTED
+Documentare,Da Vinci,1,FOUND_UNTESTED
 Documentare,HDL,0,NOT_FOUND
 Documentare,Perviy Kosmicheskiy,0,NOT_FOUND
 Documentare,V mire zhivotnyh,0,NOT_FOUND
-Sport,Eurosport 1,12,FOUND_UNTESTED
-Sport,Eurosport 2,11,FOUND_UNTESTED
+Sport,Eurosport 1,11,FOUND_UNTESTED
+Sport,Eurosport 2,10,FOUND_UNTESTED
 Sport,Setanta Sports,2,FOUND_UNTESTED
 Sport,Setanta Sports 1,0,NOT_FOUND
 Sport,Setanta Sports 2,0,NOT_FOUND
@@ -109,8 +109,8 @@ Muzica,Favorit TV,1,FOUND_UNTESTED
 Muzica,UTV,6,FOUND_UNTESTED
 Muzica,HIT FM TV,0,NOT_FOUND
 Muzica,Party Mix,1,FOUND_UNTESTED
-Muzica,Disco Mix,0,NOT_FOUND
-Copii,Cartoon Network,24,FOUND_UNTESTED
-Copii,Nickelodeon,34,FOUND_UNTESTED
+Muzica,Disco Mix,1,FOUND_UNTESTED
+Copii,Cartoon Network,17,FOUND_UNTESTED
+Copii,Nickelodeon,27,FOUND_UNTESTED
 Copii,Mult,1,FOUND_UNTESTED
 Copii,Da Vinci Kids,0,NOT_FOUND
