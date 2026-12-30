@@ -44,6 +44,8 @@ https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd
 https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalD.ro@SD" tvg-logo="https://i.imgur.com/15ILp0P.png" group-title="Generaliste",Kanal D (Romania) (480p)
 https://stream1.kanald.ro/iphone/knd-live.m3u8
+#EXTINF:-1 tvg-id="KanalD.ro@HD" tvg-logo="https://i.imgur.com/15ILp0P.png" group-title="Generaliste",Kanal D (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
 #EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Generaliste",Kanal D (Turkiye) (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Generaliste",Kanal D Drama (1080p)
@@ -164,6 +166,8 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Documentare",Discovery Channel (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Documentare",Discovery Channel (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
 #EXTINF:-1 tvg-id="DiscoveryChannel.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Documentare",Discovery Channel (Russia) (1080p)
 http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="Documentare",Discovery Channel (United Kingdom) (720p)
@@ -192,6 +196,8 @@ http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentare",Animal Planet (United States) (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentare",Animal Planet Europe Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentare",Animal Planet Latin America HD (1080p)
 http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600" group-title="Documentare",Investigation Discovery (Czech Republic)

@@ -14,7 +14,7 @@ Generaliste,Vocea Basarabiei,1,FOUND_UNTESTED
 Generaliste,Prima TV Moldova,0,NOT_FOUND
 Generaliste,Realitatea TV,1,FOUND_UNTESTED
 Generaliste,TV9,2,FOUND_UNTESTED
-Generaliste,Kanal D,3,FOUND_UNTESTED
+Generaliste,Kanal D,4,FOUND_UNTESTED
 Generaliste,TNT International,0,NOT_FOUND
 Generaliste,STS International,0,NOT_FOUND
 Generaliste,Pyatnitsa International,0,NOT_FOUND
@@ -74,8 +74,8 @@ Filme,Cinema,2,FOUND_UNTESTED
 Filme,Black,0,NOT_FOUND
 Filme,Red,2,FOUND_UNTESTED
 Filme,Sci-Fi,2,FOUND_UNTESTED
-Documentare,Discovery Channel,15,FOUND_UNTESTED
-Documentare,Animal Planet,8,FOUND_UNTESTED
+Documentare,Discovery Channel,16,FOUND_UNTESTED
+Documentare,Animal Planet,9,FOUND_UNTESTED
 Documentare,Investigation Discovery,7,FOUND_UNTESTED
 Documentare,viju Explore,0,NOT_FOUND
 Documentare,viju History,0,NOT_FOUND
